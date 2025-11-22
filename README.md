@@ -1,4 +1,4 @@
-## Hi there, I'm Elena Nazarova👋
+## Hi there, I'm Elena Nazarova 👋
 
 I'm currently working as a **Senior Software Engineer**. Possess some knowledge and hands-on experience in **Data Engineering**. I also occasionally spend time here working on my personal projects.
 
